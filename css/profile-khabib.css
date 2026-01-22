@@ -1,0 +1,87 @@
+/* ... kod reset & navbar kau ... */
+
+.close-btn {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10; /* Biar dia duduk atas sekali */
+    color: #fff;
+    background: rgba(255,255,255,0.1);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    background: rgba(210, 10, 10, 0.8); /* Tukar merah bila hover */
+}
+
+/* ... kod hero & record section kau ... *//* RESET & GLOBAL */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial Black', sans-serif; }
+body { background-color: #000; color: #fff; overflow-x: hidden; }
+
+/* NAVBAR */
+.navbar { display: flex; justify-content: space-between; padding: 20px 5%; background: #000; border-bottom: 1px solid #222; }
+.nav-links { display: flex; list-style: none; gap: 30px; }
+.nav-links a { color: #888; text-decoration: none; font-size: 13px; }
+.nav-links a.active { color: #fff; border-bottom: 2px solid #d20a0a; padding-bottom: 5px; }
+
+/* HERO SECTION */
+#fighter-hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: #111;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 80%);
+    padding: 0 10%;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+.fullname { font-size: 5rem; line-height: 0.9; text-transform: uppercase; margin: 15px 0; }
+.record-box { border-left: 4px solid #d20a0a; padding-left: 15px; }
+
+/* TEMPAT GAMBAR - POSISI SEBELAH KANAN */
+.fighter-img-container {
+    position: absolute;
+    right: 5%;
+    bottom: 0;
+    height: 90%;
+    z-index: 1;
+}
+
+.fighter-img-container img {
+    height: 100%;
+    filter: drop-shadow(-20px 0 50px rgba(0,0,0,0.8));
+}
+
+/* FIGHT RECORD TABLE */
+.record-section { padding: 60px 10%; background: #151718; }
+.section-title { font-size: 2rem; margin-bottom: 30px; }
+
+.record-table { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.record-header { display: grid; grid-template-columns: 1fr 2fr 2fr 2fr; color: #888; font-size: 0.8rem; padding: 10px; }
+.record-row { 
+    display: grid; 
+    grid-template-columns: 1fr 2fr 2fr 2fr; 
+    padding: 20px; 
+    background: #222; 
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.record-row.win .res { color: #00ff00; font-weight: bold; }

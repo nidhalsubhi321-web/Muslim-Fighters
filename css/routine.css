@@ -1,0 +1,50 @@
+/* Reset basic */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial Black', sans-serif; }
+body { background-color: #000; color: #fff; display: flex; justify-content: center; overflow-x: hidden; }
+
+.detail-container {
+    width: 90%;
+    max-width: 900px;
+    padding: 60px 0;
+    position: relative;
+}
+
+/* Design Butang X */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 0;
+    font-size: 24px;
+    cursor: pointer;
+    background: #222;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.close-btn:hover { background: #d20a0a; }
+
+/* Tajuk dan Teks */
+.title { font-size: 3.5rem; color: #d20a0a; margin-bottom: 20px; text-transform: uppercase; }
+
+.description {
+    font-family: 'Arial', sans-serif;
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+/* Kotak Video */
+.video-wrapper {
+    width: 100%;
+    border: 2px solid #222;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(210, 10, 10, 0.2);
+}

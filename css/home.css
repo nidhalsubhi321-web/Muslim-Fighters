@@ -1,0 +1,326 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000; /* Warna hitam pekat */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Container */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo kiri, Menu kanan */
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #000;
+    border-bottom: 1px solid #222; /* Garis nipis bawah navbar */
+}
+
+/* Logo */
+.logo-img {
+    height: 80px; /* Adjust saiz tinggi logo kau kat sini */
+    width: 135px;
+    display: block;
+}
+
+/* Menu Navigation */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Jarak antara menu */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #a0a0a0; /* Warna kelabu malap macam dalam screenshot */
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    padding-bottom: 8px;
+}
+
+/* Hover & Menu Aktif */
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #ffffff;
+    border-bottom: 3px solid #ff4500; /* Garis oren bawah menu */
+}
+
+/* Container untuk bungkus gambar & tulisan */
+.hero-container {
+    position: relative; /* Wajib ada supaya overlay boleh duduk atas gambar */
+    width: 100%;
+    height: 90vh; /* Tinggi bahagian ni (90% skrin) */
+    overflow: hidden;
+    background-color: #000;
+}
+
+/* Guna object-fit supaya gambar tak penyek walaupun skrin kecik/besar */
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* Bahagian ni yang buat tulisan duduk kat tengah & atas gambar */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); /* Gelapkan gambar sikit (30%) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    color: white;
+    font-size: 80px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-family: 'Arial Black', sans-serif; /* Font tebal & garang */
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+/* Supaya kat phone tulisan tak terlalu besar */
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 40px;
+    }
+}
+
+.fighters-section {
+    padding: 60px 10%;
+    background-color: #000;
+    text-align: center;
+}
+
+.section-title {
+    color: #fff;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+/* Guna Grid untuk susun 3 column */
+.fighters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Ini yang buat 3 column */
+    gap: 30px; /* Jarak antara kad */
+}
+
+.fighter-card {
+    text-decoration: none; /* Buang garis bawah link */
+    color: inherit;
+    transition: transform 0.3s ease;
+    background: #111; /* Warna background kotak sikit */
+    padding-bottom: 20px;
+}
+
+.fighter-card:hover {
+    transform: translateY(-10px); /* Kad naik sikit bila hover */
+}
+
+.fighter-image {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Biar jadi petak */
+    overflow: hidden;
+    background-color: #f0f0f0; /* Background kelabu cerah macam hifi kau */
+    margin-bottom: 15px;
+}
+
+.fighter-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fighter-info h3 {
+    color: #000; /* Warna hitam ikut hifi */
+    background-color: #fff; /* Tulisan atas putih */
+    margin: 0;
+    padding: 5px 0;
+    font-size: 1.1rem;
+}
+
+.fighter-info p {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+.video-section {
+    width: 100%;
+    background-color: #000;
+    padding: 40px 0; /* Jarak antara section fighters dengan video */
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Kau boleh adjust tinggi video kat sini */
+    overflow: hidden;
+}
+
+.bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Biar video tak penyek, dia akan crop ikut saiz container */
+}
+
+/* Lapisan overlay kalau nak nampak gelap sikit */
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); /* Gelap 30% */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-overlay h2 {
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+
+.bio-section {
+    background-color: #000;
+    color: #fff;
+    padding: 80px 10%;
+}
+
+.bio-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+
+/* Biar fighter kedua gambar duduk belah kanan */
+.bio-container.reverse {
+    flex-direction: row-reverse;
+}
+
+.bio-image {
+    flex: 1;
+    min-width: 400px;
+}
+
+.bio-image img {
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid #ff4500; /* Garis oren tema BYON */
+    filter: grayscale(30%); /* Efek 'tough' sikit */
+    transition: 0.3s;
+}
+
+.bio-image img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+
+.bio-text {
+    flex: 1;
+}
+
+.bio-text h2 {
+    font-size: 2.5rem;
+    color: #ff4500; /* Warna oren BYON */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.bio-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ccc;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Responsif untuk Phone */
+@media (max-width: 900px) {
+    .bio-container, .bio-container.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .bio-image {
+        min-width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+/* --- BAHAGIAN POWERFUL QUOTES --- */
+
+.quotes-section {
+    background-color: #000;
+    padding: 100px 15%;
+    text-align: center;
+    border-top: 1px solid #222; /* Garis nipis pemisah */
+    border-bottom: 1px solid #222;
+}
+
+.quotes-container {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 100px;
+    color: #ff4500; /* Warna oren BYON */
+    font-family: 'Georgia', serif;
+    line-height: 0;
+    display: block;
+    margin-bottom: 30px;
+    opacity: 0.6;
+}
+
+.quote-text {
+    font-size: 2.2rem;
+    color: #fff;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.quote-author {
+    font-size: 1.2rem;
+    color: #ff4500;
+    letter-spacing: 4px;
+    font-weight: 900;
+}
+
+/* Responsif untuk Phone */
+@media (max-width: 768px) {
+    .quote-text {
+        font-size: 1.5rem;
+    }
+    .quotes-section {
+        padding: 60px 10%;
+    }
+}
+
+

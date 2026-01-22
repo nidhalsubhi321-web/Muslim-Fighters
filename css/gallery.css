@@ -1,0 +1,129 @@
+/* Reset & Base */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial Black', sans-serif; }
+body { background-color: #000; color: #fff; }
+
+/* Global Navbar (Tema Sebijik Untuk Semua) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #000;
+    border-bottom: 2px solid #d20a0a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { color: #fff; font-size: 1.5rem; text-decoration: none; }
+.logo span { color: #d20a0a; }
+
+.nav-links { list-style: none; display: flex; }
+.nav-links li { margin-left: 25px; }
+.nav-links a { 
+    text-decoration: none; 
+    color: #fff; 
+    font-size: 0.9rem; 
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+.nav-links a:hover, .nav-links a.active { color: #d20a0a; border-bottom: 2px solid #d20a0a; }
+
+/* Layout Container */
+.container { width: 90%; max-width: 1200px; margin: 40px auto; }
+.section-title { color: #d20a0a; text-transform: uppercase; margin-bottom: 25px; font-size: 2rem; border-left: 5px solid #d20a0a; padding-left: 15px; }
+
+/* Media Grids */
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 25px; }
+
+/* Media Boxes */
+.media-box { border: 2px solid #222; border-radius: 10px; overflow: hidden; background: #111; position: relative; }
+.img-box { height: 250px; cursor: pointer; }
+.img-box img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+.img-box:hover img { transform: scale(1.1); }
+
+.video-box { padding-bottom: 56.25%; height: 0; }
+.video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+
+
+
+
+
+
+.logo img {
+    height: 80px; /* Adjust tinggi ni ikut kesesuaian logo kau */
+    width: 135px;  /* Biar lebar dia ikut ratio gambar asal */
+    display: block;
+    transition: 0.3s;
+}
+
+.logo img:hover {
+    transform: scale(1.05); /* Logo akan besar sikit bila di-hover */
+}
+
+/* Pastikan navbar kekal kemas */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%; /* Kurangkan padding sikit supaya lebih 'compact' */
+    background: #000;
+    border-bottom: 2px solid #d20a0a;
+}
+
+
+
+/* Navigation Bar Utama */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%; /* Jarak kiri kanan yang konsisten */
+    background-color: #000;
+    border-bottom: 1px solid #222; /* Garis halus bawah nav */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Saiz Logo Bulat */
+.logo img {
+    height: 60px; /* Saiz yang sama macam kat Home */
+    width: auto;
+    display: block;
+}
+
+/* Susunan Menu Link */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Jarak antara teks HOME, LIFESTYLE, dll */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #888; /* Warna kelabu malap untuk link tak aktif */
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+/* Warna bila aktif (Gallery) atau bila letak mouse */
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #fff; /* Warna putih terang */
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,104 @@
+/* --- RESET & BASIC --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #000; /* Latar belakang hitam tema BYON */
+    color: white;
+}
+
+/* --- NAVBAR STYLING --- */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo kiri, Menu kanan */
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #000;
+    border-bottom: 1px solid #222; /* Garis nipis bawah navbar */
+}
+
+.logo-img {
+    height: 80px; /* Adjust saiz tinggi logo kau kat sini */
+    width: 135px;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #888;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #fff;
+    border-bottom: 2px solid #ff4500; /* Garisan oren bawah menu aktif */
+    padding-bottom: 5px;
+}
+
+/* --- FIGHTERS GRID (Page Fighters) --- */
+.fighters-section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.fighters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.fighter-card {
+    text-decoration: none;
+    background: #111;
+    transition: 0.3s;
+}
+
+.fighter-card:hover {
+    transform: translateY(-10px);
+}
+
+.fighter-image img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.fighter-info {
+    padding: 15px;
+    background: #fff; /* Info background putih ikut hifi */
+}
+
+.fighter-info h3 {
+    color: #000;
+}
+
+.fighter-info p {
+    color: #555;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .fighters-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; } /* Kau boleh tambah hamburger menu nanti */
+}
